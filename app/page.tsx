@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useCallback, useRef } from "react";
 
-const TOTAL_SLIDES = 97;
+const TOTAL_SLIDES = 91;
 const slides = Array.from({ length: TOTAL_SLIDES }, (_, i) =>
   `/slides/${String(i + 1).padStart(3, "0")}.webp`
 );
